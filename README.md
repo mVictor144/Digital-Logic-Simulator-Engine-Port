@@ -1,2 +1,2 @@
-# Digital-Logic-Simulator-PC-Port
-Unofficial PC port of Digital Logic Simulator.
+# Digital-Logic-Simulator-Engine-Port
+Unofficial Engine port of Digital Logic Simulator.
